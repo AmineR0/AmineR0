@@ -31,6 +31,6 @@ A search tool for looking up Moroccan companies by name or ICE number.
 ### Espace Oubaid
 I built and maintained the public website for Espace Oubaid in the Berrechid area. It gives travelers a place to find the restaurant, gas station, and other services before they stop.
 
-[Live site](https://www.espaceoubaid.com/)
+[Live site](https://www.espaceoubaid.com/) · [GitHub repository (private)](https://github.com/AmineR0/espace-oubaid)
 
 [LinkedIn](https://www.linkedin.com/in/aminerifai/)

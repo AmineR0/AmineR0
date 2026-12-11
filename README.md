@@ -16,6 +16,15 @@ A Windows 11 endpoint sending security events to Wazuh on Ubuntu, all running in
 
 I set up a Zabbix dashboard on my Debian home server to track uptime, CPU usage, and memory usage.
 
+## Research
+
+### CasaDev Intelligence Group (CIG)
+
+I work on cybersecurity research with CIG, an independent research group in Casablanca that also covers AI and emerging technologies.
+
+- **Publication:** [Operational Migration to Post-Quantum Cryptography](https://www.casadevagency.com/publications/operational-migration-post-quantum-cryptography) · December 2026. My research note looks at what it takes to move real systems to post-quantum cryptography, from taking inventory to testing the rollout and planning for rollback.
+- [Research site](https://www.casadevagency.com/) · [CasaDev on LinkedIn](https://www.linkedin.com/company/casadev-agency/)
+
 ## Live web projects
 
 ### Bac Resultat

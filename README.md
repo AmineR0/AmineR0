@@ -2,12 +2,19 @@
 
 ## About me
 
-I’m Amine, a third-year computer engineering student at EMSI in Casablanca. I like figuring out how things work, especially networks and security tools. I started with web projects, and lately I’ve been learning how to monitor systems and make sense of security alerts. I like building things that are simple and useful.
+I’m Amine, a computer engineering student at EMSI in Casablanca and a nerd for networks and security. I like breaking things in my own lab, then checking whether the logs are willing to testify.
 
-## Projects
+I’m curious about what happens after something goes wrong: what got logged, what triggered an alert, and what the dashboard missed.
 
-- [**Bac Resultat**](https://github.com/AmineR0/v0-website-analysis) — I built this calculator to help Moroccan students estimate their bac grades in Arabic or French.
-- [**IceMorocco**](https://github.com/AmineR0/icemar.com) — A site for finding Moroccan companies by name or ICE number.
-- [**Wazuh lab**](projects/wazuh-lab/README.md) — I set up a Windows machine and a Wazuh server to see which events generate alerts and what those alerts tell me.
+## Security projects
+
+### [Wazuh security monitoring lab](projects/wazuh-lab/README.md)
+
+A Windows 11 endpoint sending security events to Wazuh on Ubuntu, all running in VMware. The write-up covers how I set it up, what I investigated in the dashboard, and how I used configuration checks and MITRE ATT&CK to make sense of the findings.
+
+## Web projects
+
+- [**Bac Resultat**](https://github.com/AmineR0/v0-website-analysis): Moroccan bac grade calculator in Arabic and French.
+- [**IceMorocco**](https://github.com/AmineR0/icemar.com): Moroccan company lookup by name or ICE number.
 
 [LinkedIn](https://www.linkedin.com/in/aminerifai/)

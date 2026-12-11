@@ -16,9 +16,21 @@ A Windows 11 endpoint sending security events to Wazuh on Ubuntu, all running in
 
 I set up a Zabbix dashboard on my Debian home server to track uptime, CPU usage, and memory usage.
 
-## Web projects
+## Live web projects
 
-- [**Bac Resultat**](https://github.com/AmineR0/v0-website-analysis): Moroccan bac grade calculator in Arabic and French.
-- [**IceMorocco**](https://github.com/AmineR0/icemar.com): Moroccan company lookup by name or ICE number.
+### Bac Resultat
+A bilingual calculator for Moroccan students to estimate their bac average and the national exam grade they need.
+
+[Live site](https://www.bacresultat.com/) · [Source code](https://github.com/AmineR0/v0-website-analysis)
+
+### IceMorocco
+A search tool for looking up Moroccan companies by name or ICE number.
+
+[Live site](https://icemorocco.com/) · [Source code](https://github.com/AmineR0/icemar.com)
+
+### Espace Oubaid
+I built and maintained the public website for Espace Oubaid in the Berrechid area. It gives travelers a place to find the restaurant, gas station, and other services before they stop.
+
+[Live site](https://www.espaceoubaid.com/)
 
 [LinkedIn](https://www.linkedin.com/in/aminerifai/)
